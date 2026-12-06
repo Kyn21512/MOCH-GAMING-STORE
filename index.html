@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="MOCH Gaming Store - Top up game cepat, aman, dan mudah.">
+  <meta name="theme-color" content="#090914">
+  <title>MOCH GAMING STORE — Top Up Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">⚡ TOP UP GAME FAVORITMU — CEPAT, MUDAH, DAN PRAKTIS</div>
+  <header class="header">
+    <a class="brand" href="#"><span class="brand-mark">M</span><span>MOCH<span class="brand-accent">STORE</span><small>GAME TOP UP CENTER</small></span></a>
+    <nav><a href="#games">Daftar Game</a><a href="#cara">Cara Top Up</a><a href="#bantuan">Bantuan</a></nav>
+    <button class="btn btn-outline" id="loginBtn">Masuk</button>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><span class="eyebrow"><i></i> #1 TEMAN MAIN GAME KAMU</span><h1>LEVEL UP.<br><span>TOP UP NOW.</span></h1><p>Isi ulang game favorit jadi lebih praktis. Pilih game, masukkan ID, tentukan nominal, lalu lanjutkan pesananmu.</p><a class="btn btn-primary" href="#games">Mulai Top Up <b>↗</b></a><div class="trust"><span>✓ Proses praktis</span><span>✓ Pilihan game populer</span><span>✓ Bantuan admin</span></div></div>
+      <div class="hero-art"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="hero-card"><span class="hero-card-label">MOCH / GAME ZONE</span><div class="hero-symbol">M<span>+</span></div><strong>YOUR GAME.<br>YOUR RULES.</strong><small>TOP UP MADE SIMPLE</small></div><div class="floating-tag tag-top">⚡ FAST CHECKOUT</div><div class="floating-tag tag-bottom">🎮 GAME ON!</div></div>
+    </section>
+    <section class="stats"><div><strong>24/7</strong><span>Akses website</span></div><div><strong>MUDAH</strong><span>Alur pemesanan</span></div><div><strong>AMAN</strong><span>Utamakan keamanan</span></div><div><strong>SUPPORT</strong><span>Bantuan pelanggan</span></div></section>
+    <section class="section" id="games"><div class="section-heading"><div><span class="eyebrow">PILIH GAME FAVORITMU</span><h2>Top Up <span>Games</span></h2><p>Pilih game untuk mulai membuat pesanan.</p></div><div class="search-wrap">⌕ <input id="gameSearch" type="search" placeholder="Cari game..."></div></div>
+      <div class="game-grid" id="gameGrid">
+        <button class="game-card selected" data-game="Mobile Legends" data-desc="Diamond"><span class="game-art ml">ML</span><span><b>Mobile Legends</b><small>Diamond</small></span><span class="arrow">↗</span></button>
+        <button class="game-card" data-game="Free Fire" data-desc="Diamond"><span class="game-art ff">FF</span><span><b>Free Fire</b><small>Diamond</small></span><span class="arrow">↗</span></button>
+        <button class="game-card" data-game="PUBG Mobile" data-desc="UC"><span class="game-art pubg">PUBG</span><span><b>PUBG Mobile</b><small>Unknown Cash</small></span><span class="arrow">↗</span></button>
+        <button class="game-card" data-game="Roblox" data-desc="Robux"><span class="game-art roblox">R</span><span><b>Roblox</b><small>Robux</small></span><span class="arrow">↗</span></button>
+        <button class="game-card" data-game="Valorant" data-desc="Points"><span class="game-art valo">V</span><span><b>Valorant</b><small>Points</small></span><span class="arrow">↗</span></button>
+        <button class="game-card" data-game="Genshin Impact" data-desc="Genesis Crystal"><span class="game-art genshin">GI</span><span><b>Genshin Impact</b><small>Genesis Crystal</small></span><span class="arrow">↗</span></button>
+      </div>
+    </section>
+    <section class="order-section" id="order"><div class="order-intro"><span class="eyebrow">PESANAN BARU</span><h2>Siap untuk <span>Top Up?</span></h2><p>Lengkapi detail pesananmu. Harga di bawah ini hanya contoh tampilan dan belum terhubung ke penyedia produk.</p><div class="secure-note">🔒 Jangan pernah berikan password akun game kepada siapa pun.</div></div>
+      <form class="order-card" id="orderForm"><div class="form-title"><span class="step">01</span><div><b>Detail akun game</b><small>Masukkan informasi akun tujuan</small></div></div>
+        <label>Game yang dipilih<input id="selectedGame" value="Mobile Legends" readonly></label>
+        <div class="field-row"><label>ID Pemain<input id="playerId" required placeholder="Masukkan User ID"></label><label>ID Server<input id="serverId" placeholder="(Jika diperlukan)"></label></div>
+        <div class="form-title second"><span class="step">02</span><div><b>Pilih nominal</b><small>Pilih paket yang kamu inginkan</small></div></div>
+        <div class="nominal-grid" id="nominalGrid"><button type="button" class="nominal active" data-name="86 Diamond" data-price="20000"><b>86</b><small>Diamond</small><strong>Rp20.000</strong></button><button type="button" class="nominal" data-name="172 Diamond" data-price="39000"><b>172</b><small>Diamond</small><strong>Rp39.000</strong></button><button type="button" class="nominal" data-name="257 Diamond" data-price="58000"><b>257</b><small>Diamond</small><strong>Rp58.000</strong></button><button type="button" class="nominal" data-name="344 Diamond" data-price="77000"><b>344</b><small>Diamond</small><strong>Rp77.000</strong></button></div>
+        <div class="summary"><span>Ringkasan pesanan</span><b id="summaryName">86 Diamond</b><strong id="summaryPrice">Rp20.000</strong></div>
+        <button class="btn btn-primary btn-wide" type="submit">Buat Pesanan <span>→</span></button><p class="form-disclaimer">Demo antarmuka: tombol ini belum memproses pembayaran atau mengirim item ke akun game.</p>
+      </form>
+    </section>
+    <section class="section how" id="cara"><div class="section-heading"><div><span class="eyebrow">GAMPANG BANGET</span><h2>Cara <span>Top Up</span></h2></div></div><div class="steps"><article><span>01</span><h3>Pilih game</h3><p>Pilih game yang ingin kamu isi ulang.</p></article><article><span>02</span><h3>Isi data akun</h3><p>Masukkan User ID dan server dengan benar.</p></article><article><span>03</span><h3>Pilih nominal</h3><p>Tentukan paket top up yang tersedia.</p></article><article><span>04</span><h3>Selesaikan pembayaran</h3><p>Ikuti instruksi pembayaran setelah sistem resmi aktif.</p></article></div></section>
+    <section class="help-banner" id="bantuan"><div><span class="eyebrow">BUTUH BANTUAN?</span><h2>Kami siap bantu kamu.</h2><p>Hubungi admin untuk pertanyaan seputar pesanan dan layanan.</p></div><a class="btn btn-light" href="https://wa.me/" target="_blank" rel="noreferrer">Hubungi Admin ↗</a></section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">M</span><span>MOCH<span class="brand-accent">STORE</span><small>GAME TOP UP CENTER</small></span></a><p>© <span id="year"></span> MOCH GAMING STORE. Dibuat untuk komunitas gamers Indonesia.</p><span class="footer-note">Play more. Worry less.</span></footer>
+  <dialog id="notice"><div class="dialog-icon">✦</div><h3>Demo pemesanan</h3><p id="noticeText">Fitur pesanan akan aktif setelah backend, katalog resmi, dan payment gateway dihubungkan.</p><button class="btn btn-primary" id="closeNotice">Mengerti</button></dialog>
+  <script src="app.js"></script>
+</body></html>
